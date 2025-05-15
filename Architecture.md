@@ -1,4 +1,3 @@
-<h2>Architecture</h2>
 <h3>Overview</h3>
 <p>CodeNearby is a monorepo-style <strong>Next.js 14</strong> application utilizing the <strong>App Router</strong>, with full-stack integration. It combines:</p>
 <ul>
