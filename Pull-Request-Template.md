@@ -1,5 +1,3 @@
-# Pull Request Template
-
 This guide explains the standard structure and expectations for submitting a **Pull Request** (PR) to the **CodeNearby** repository. Following this ensures high-quality contributions, better collaboration, and easier reviews.
 
 ---
